@@ -1,0 +1,9 @@
+name: GraphObject
+version: '1.0-SNAPSHOT'
+main: ramadevs.graphObject.GraphObject
+api-version: '1.21'
+
+commands:
+  start:
+    description: Start the BFS
+    usage: /<command>
